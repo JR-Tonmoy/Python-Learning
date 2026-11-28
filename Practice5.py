@@ -1,4 +1,6 @@
 #Type Custing (Akti data type thaka onno data type a neya jaya k bujhai)
+
+
 num1=input("Enter first number:")
 num2=input("Enter second number:")
 result=int(num1)+int(num2)

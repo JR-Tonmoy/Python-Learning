@@ -1,4 +1,5 @@
 #Getting user input 
+
 name = input("Enter your name")
 age = input("Enter your age")
 gpa = input("Enter your CGPA")

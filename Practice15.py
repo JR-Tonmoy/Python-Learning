@@ -11,7 +11,7 @@ elif marks>=50 and marks<=59:
     print("B")
 elif marks>=40 and marks<=49:
     print("C")
-elif marks>=30 and marks<=39:
+elif marks>=33 and marks<=39:
     print("D")
 else:
     print("You have Failed the exam")
